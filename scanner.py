@@ -71,13 +71,15 @@ def run_screener(page, url):
     """Read the results table, page by page."""
     rows, seen = [], set()
     for number in range(1, 101):
-        response = page.goto(f"{url}?limit=50&page={number}", wait_until="domcontentloaded", timeout=60000)
+        response = page.goto(url if number == 1 else f"{url}?page={number}", wait_until="domcontentloaded", timeout=60000)
         if response.status >= 400:
             if number == 1:
                 raise RuntimeError(f"HTTP {response.status}")
             break
         if "/login" in page.url or "/register" in page.url:
-            print("  Screener wants a login for more pages. Run with --login.")
+            if number == 1:
+                raise RuntimeError("Screener asked for login")
+            print("  Only the first page saved. Add the login secrets to get all pages.")
             break
 
         found = page.evaluate("""() => {
@@ -128,6 +130,7 @@ def main():
         page = browser.new_page()
 
         email = os.environ.get("SCREENER_EMAIL")
+        print("Screener secrets found" if email else "Screener secrets NOT set")
         if email:
             page.goto("https://www.screener.in/login/")
             page.fill("input[name=username]", email)
