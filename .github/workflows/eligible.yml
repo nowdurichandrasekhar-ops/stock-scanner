@@ -1,0 +1,36 @@
+name: Build eligible stocks
+on:
+  workflow_run:
+    workflows: ["Daily stock scan"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: eligible-build
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-build.txt
+      - run: pip install -r requirements-build.txt
+      - name: Run tests
+        run: python -m unittest discover -s tests
+      - name: Build eligible list
+        run: python src/build_eligible.py
+      - name: Save results
+        run: |
+          git config user.name "eligible-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add eligible
+          git diff --cached --quiet || git commit -m "Eligible stocks $(TZ=Asia/Kolkata date +%F)"
+          git pull --rebase
+          git push
