@@ -74,10 +74,14 @@ def score_stock(annual, quarterly, info):
     def add(name, value, points, max_points):
         if value is not None:
             components.append((name, max(0,min(max_points,points)),max_points))
-    add("sales_growth",rev_g, 15 if rev_g>=15 else 10 if rev_g>=8 else 5 if rev_g>0 else 0,15)
-    add("profit_growth",profit_g, 15 if profit_g>=15 else 10 if profit_g>=8 else 5 if profit_g>0 else 0,15)
-    add("roe",roe*100, 15 if roe>=.20 else 10 if roe>=.12 else 5 if roe>0 else 0,15)
-    add("operating_margin",opm, 15 if opm>=20 else 10 if opm>=12 else 5 if opm>0 else 0,15)
+if rev_g is not None:
+        add("sales_growth",rev_g, 15 if rev_g>=15 else 10 if rev_g>=8 else 5 if rev_g>0 else 0,15)
+    if profit_g is not None:
+        add("profit_growth",profit_g, 15 if profit_g>=15 else 10 if profit_g>=8 else 5 if profit_g>0 else 0,15)
+    if roe is not None:
+        add("roe",roe*100, 15 if roe>=.20 else 10 if roe>=.12 else 5 if roe>0 else 0,15)
+    if opm is not None:
+        add("operating_margin",opm, 15 if opm>=20 else 10 if opm>=12 else 5 if opm>0 else 0,15)
     if debt_equity is not None: add("debt_equity",debt_equity,10 if debt_equity<.3 else 7 if debt_equity<.7 else 3 if debt_equity<1.5 else 0,10)
     if fcf is not None: add("cash_flow",fcf,10 if fcf>0 else 0,10)
     if pe is not None: add("valuation_pe",pe,10 if 0<pe<20 else 7 if pe<30 and pe>0 else 3 if pe<45 and pe>0 else 0,10)
