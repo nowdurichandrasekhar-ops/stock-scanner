@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-20T12:23:06+05:30",
+  "run_at": "2026-12-20T12:27:08+05:30",
   "eligible_rows": 30,
   "price_source": "Fyers API v3 history (daily)",
   "failed_symbols": [],
@@ -7,7 +7,9 @@
   "latest_completed_session": "2026-12-18",
   "symbols": 30,
   "symbols_not_ok": [],
-  "nse_files_read": [],
-  "delivery_data_dates": 0,
+  "nse_files_read": [
+    "sec_bhavdata_full_18122026.csv"
+  ],
+  "delivery_data_dates": 1,
   "issue_counts": {}
 }
