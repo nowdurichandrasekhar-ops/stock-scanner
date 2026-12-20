@@ -1,4 +1,5 @@
 ﻿symbol,name,scan_count,scans
+RELCNX100,RELCNX100,5,Chartink - Early Momentum; Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup; Chartink - Consolidation Breakout
 SHRIPISTON,Shriram Pistons & Rings Limited,4,Chartink - Early Momentum; Chartink - VCP Breakout; Chartink - Swing Bullish Setup; Screener - High Probability
 MEDANTA,Global Health Ltd,4,Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup; Screener - High Probability
 ASTERDM,Aster DM Healthcare Ltd,4,Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup; Screener - Big Volume Breakout
@@ -6,9 +7,9 @@ BLS,Bls International Services Limited,4,Chartink - High Volume Breakout; Charti
 CEMPRO,Cemindia Projects Ltd,3,Chartink - Early Momentum; Chartink - High Volume Breakout; Screener - High Probability
 BBOX,Black Box Ltd,3,Chartink - Early Momentum; Chartink - VCP Breakout; Screener - Big Volume Breakout
 GRANULES,Granules India Limited,3,Chartink - Early Momentum; Chartink - Swing Bullish Setup; Chartink - Consolidation Breakout
-PROTEAN,Protean eGov Technologies Ltd,3,Chartink - Early Momentum; Chartink - VCP Breakout; Screener - Big Volume Breakout
 PARADEEP,Paradeep Phosphates Ltd,3,Chartink - Early Momentum; Chartink - VCP Breakout; Chartink - Swing Bullish Setup
 SHAILY,Shaily Engineering Plastics Ltd,3,Chartink - VCP Breakout; Chartink - Swing Bullish Setup; Screener - Sales Profit Growth
+SUNPHARMA,Sun Pharmaceuticals Industries Limited,3,Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
 SETL,Standard Enginnering Technology Ltd,3,Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
 BLSE,BLS E-Services Ltd,3,Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
 MOHEALTH,Motilal Oswal S&P BSE Healthcare ETF,3,Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
@@ -16,11 +17,11 @@ NATCOPHARM,Natco Pharma Limited,3,Chartink - High Volume Breakout; Chartink - Sw
 ICEMAKE,ICE Make Refrigeration Ltd,3,Chartink - High Volume Breakout; Chartink - Swing Bullish Setup; Chartink - Consolidation Breakout
 SBIFUNDS,SBI Funds Management Ltd,3,Chartink - High Volume Breakout; Chartink - Swing Bullish Setup; Screener - High Probability
 ISGEC,ISGEC Heavy Engineering  Ltd,2,Chartink - Early Momentum; Chartink - VCP Breakout
+PROTEAN,Protean eGov Technologies Ltd,2,Chartink - Early Momentum; Chartink - VCP Breakout
 BSLNIFTY,Aditya Birla Sun Life Nifty 50 ETF,2,Chartink - Early Momentum; Chartink - VCP Breakout
 CENTUM,Centum Electronics Limited,2,Chartink - VCP Breakout; Chartink - Swing Bullish Setup
 BSE,BSE (Bombay stock exchange) Ltd,2,Chartink - VCP Breakout; Screener - High Probability
 ANANDRATHI,Anand Rathi Wealth Ltd,2,Chartink - VCP Breakout; Chartink - Swing Bullish Setup
-SUNPHARMA,Sun Pharmaceuticals Industries Limited,2,Chartink - VCP Breakout; Chartink - Swing Bullish Setup
 INDOMIM,Indo-MIM Ltd,2,Chartink - VCP Breakout; Chartink - Swing Bullish Setup
 CIPLA,Cipla Limited,2,Chartink - VCP Breakout; Chartink - Swing Bullish Setup
 GRAPHITE,Graphite India Limited,2,Chartink - VCP Breakout; Chartink - High Volume Breakout
@@ -42,7 +43,7 @@ KRSNAA,Krsnaa Diagnostics Ltd,2,Chartink - High Volume Breakout; Chartink - Swin
 ALKEM,Alkem Laboratories Limited,2,Chartink - Swing Bullish Setup; Screener - Big Volume Breakout
 UNICHEMLAB,Unichem Laboratories Limited,2,Chartink - Swing Bullish Setup; Screener - Big Volume Breakout
 BIOCON,Biocon Limited,2,Chartink - Swing Bullish Setup; Screener - Big Volume Breakout
-HEXATRADEX,Hexa Tradex Limited,2,Chartink - Swing Bullish Setup; Chartink - Consolidation Breakout
+BORANA,Borana Weaves Ltd,2,Chartink - Swing Bullish Setup; Screener - Strong Stocks
 LUPIN,Lupin,2,Screener - Big Volume Breakout; Screener - Sales Profit Growth
 MCX,Multi Comm. Exc.,2,Screener - High Probability; Screener - Sales Profit Growth
 543787,Macfos,2,Screener - High Probability; Screener - Long Term Stocks
@@ -58,12 +59,14 @@ DIGJAMLMTD,Digjam Ltd,1,Chartink - Early Momentum
 MONIFTY500,Motilal Oswal Nifty 500 ETF,1,Chartink - Early Momentum
 PTCIL,PTC Industries Ltd,1,Chartink - VCP Breakout
 UNIMECH,Unimech Aerospace and Manufacturing Ltd,1,Chartink - VCP Breakout
+360ONE,360 ONE WAM Ltd,1,Chartink - VCP Breakout
 SHREEJISPG,Shreeji Shipping Global Ltd,1,Chartink - VCP Breakout
 MIIL,Meghna Infracon Infrastructure Ltd,1,Chartink - VCP Breakout
 SCPL,Sheetal Cool Products Ltd,1,Chartink - VCP Breakout
 HLEGLAS,HLE Glascoat Ltd,1,Chartink - VCP Breakout
+RBLBANK,Rbl Bank Limited,1,Chartink - VCP Breakout
 NXT100CASE,Zerodha Nifty Next 100 ETF,1,Chartink - VCP Breakout
-ORISSAMINE,The Orissa Minerals Development Company Limited,1,Chartink - High Volume Breakout
+SHUKRAPHAR,Shukra Pharmaceuticals Ltd,1,Chartink - Smallcap Multibagger
 RUSTOMJEE,Keystone Realtors Ltd,1,Chartink - High Volume Breakout
 GEECEE,Geecee Ventures Limited,1,Chartink - High Volume Breakout
 KIRANVYPAR,Kiran Vyapar Ltd,1,Chartink - High Volume Breakout
@@ -72,31 +75,34 @@ SRTL,Shree Ram Twistex Ltd,1,Chartink - High Volume Breakout
 DHRUV,Dhruv Consultancy Services Ltd,1,Chartink - High Volume Breakout
 TECILCHEM,TECIL Chemical & Hydro Power Ltd,1,Chartink - High Volume Breakout
 HAZOOR,Hazoor Multi Projects Ltd,1,Chartink - High Volume Breakout
-SHYAMTEL,Shyam Telecom Limited,1,Chartink - High Volume Breakout
+UNIVAFOODS,Univa Foods Ltd,1,Chartink - High Volume Breakout
+MAHSCOOTER,Maharashtra Scooters Limited,1,Chartink - Swing Bullish Setup
 COROMANDEL,Coromandel International Limited,1,Chartink - Swing Bullish Setup
 JENBURPH,Jenburkt Pharmaceuticals Ltd,1,Chartink - Swing Bullish Setup
 KIRLPNU,Kirloskar Pneumatic Company Ltd,1,Chartink - Swing Bullish Setup
 CEIGALL,Ceigall India Ltd,1,Chartink - Swing Bullish Setup
 MBECL,Mcnally Bharat Engineering Company Limited,1,Chartink - Swing Bullish Setup
-GODIGIT,Go Digit General Insurance Ltd,1,Chartink - Swing Bullish Setup
+AXISNIFTY,Axis Nifty ETF,1,Chartink - Swing Bullish Setup
+GSEC10IETF,ICICI Prudential Nifty 10 yr Benchmark G-Sec ETF,1,Chartink - Swing Bullish Setup
+HINDWAREAP,Hindware Home Innovation Ltd,1,Chartink - Swing Bullish Setup
+HEXATRADEX,Hexa Tradex Limited,1,Chartink - Swing Bullish Setup
 LEAPIND,Leap India Ltd,1,Chartink - Swing Bullish Setup
 RRECL,RDB Real Estate Construction Ltd,1,Chartink - Swing Bullish Setup
 SYSTMTXC,Systematix Corporate Services Ltd,1,Chartink - Swing Bullish Setup
 PNBGILTS,Pnb Gilts Limited,1,Chartink - Swing Bullish Setup
 HTEL,Hy-Tech Engineers Ltd,1,Chartink - Swing Bullish Setup
-SRD,Shankar Lal Rampal Dye-Chem Ltd,1,Chartink - Swing Bullish Setup
 MANAKALUCO,Manaksia Aluminium Company Limited,1,Chartink - Swing Bullish Setup
-PHARMAIETF,ICICI Prudential Nifty Pharma ETF,1,Chartink - Swing Bullish Setup
 MBLINFRA,Mbl Infrastructures Limited,1,Chartink - Swing Bullish Setup
 BLUECOAST,Blue Coast Hotels Limited,1,Chartink - Swing Bullish Setup
 YESBANK,Yes Bank Limited,1,Chartink - Swing Bullish Setup
-HDFCNIF100,HDFC Nifty 100 ETF,1,Chartink - Consolidation Breakout
 GLENMARK,Glenmark Pharma.,1,Screener - Big Volume Breakout
 SAILIFE,Sai Life,1,Screener - Big Volume Breakout
 GHCL,GHCL,1,Screener - Big Volume Breakout
 CGCL,Capri Global,1,Screener - Big Volume Breakout
 ONEPOINT,One Point One,1,Screener - Big Volume Breakout
 HUBTOWN,Hubtown,1,Screener - Big Volume Breakout
+INDUSINDBK,IndusInd Bank,1,Screener - Big Volume Breakout
+BANKBARODA,Bank of Baroda,1,Screener - Big Volume Breakout
 GILLETTE,Gillette India,1,Screener - High Probability
 NESTLEIND,Nestle India,1,Screener - High Probability
 CAMS,Cams Services,1,Screener - High Probability
@@ -174,7 +180,6 @@ EMUDHRA,eMudhra,1,Screener - High Probability
 GALAPREC,Gala Precis. Eng,1,Screener - High Probability
 LAXMIDENTL,Laxmi Dental,1,Screener - High Probability
 544900,Complete Sports and Management,1,Screener - Multibagger Stocks
-JSLL,Jeena Sikho,1,Screener - Multibagger Stocks
 VIVIDEL,Vivid Electromech,1,Screener - Multibagger Stocks
 544980,SJP Ultrasonics,1,Screener - Multibagger Stocks
 GVT&D,GE Vernova T&D,1,Screener - Sales Profit Growth
@@ -194,7 +199,6 @@ GARUDA,Garuda Cons,1,Screener - Strong Stocks
 526727,Garnet Construct,1,Screener - Strong Stocks
 VIGOR,Vigor Plast,1,Screener - Strong Stocks
 VGINFOTECH,Virtual Galaxy,1,Screener - Strong Stocks
-BORANA,Borana Weaves,1,Screener - Strong Stocks
 521178,Sri Ramakr. Mill,1,Screener - Strong Stocks
 MGSL,Matrix Geo Sol.,1,Screener - Strong Stocks
 ANNU,Annu Projects,1,Screener - Strong Stocks
@@ -220,5 +224,4 @@ FLYSBS,FlySBS Aviation,1,Screener - Long Term Stocks
 BLUEWATER,Blue Water,1,Screener - Long Term Stocks
 544501,Sugs Lloyd,1,Screener - Long Term Stocks
 HPTL,HP Telecom,1,Screener - Long Term Stocks
-DRAGARWQ,Dr Agarwal's Eye,1,Screener - Long Term Stocks
 HUDCO,H U D C O,1,Screener - Long Term Stocks
