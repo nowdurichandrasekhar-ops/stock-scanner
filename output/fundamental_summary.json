@@ -1,0 +1,12 @@
+{
+  "run_at_utc": "2026-12-20T09:20:42+00:00",
+  "input_file": "eligible/eligible_stocks.csv",
+  "eligible_symbols": 30,
+  "symbols_with_analysis_rows": 30,
+  "annual_rows": 141,
+  "quarterly_rows": 180,
+  "symbols_with_score": 30,
+  "issue_count": 39,
+  "provider": "Yahoo Finance via yfinance",
+  "disclaimer": "Unofficial data feed; not exchange-certified or investment advice. Verify material figures against company filings."
+}

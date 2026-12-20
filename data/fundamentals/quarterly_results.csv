@@ -1,0 +1,181 @@
+symbol,company_name,period_end,period_type,provider,retrieved_at_utc,revenue,operating_income,net_income,basic_eps
+CIPLA,Cipla Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,74039300000.0,10429200000.0,8775400000.0,10.86
+CIPLA,Cipla Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,71192800000.0,8880600000.0,7890500000.0,9.77
+CIPLA,Cipla Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,65412000000.0,6140500000.0,5546400000.0,6.87
+CIPLA,Cipla Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,70744800000.0,9767100000.0,6758000000.0,8.37
+CIPLA,Cipla Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,75894400000.0,,,16.73
+CIPLA,Cipla Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,15254200000.0,12976200000.0,
+CIPLA,Cipla Limited,2025-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,,
+FACT,Fertilizers and Chemicals Travancore Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,14637300000.0,914400000.0,392800000.0,0.61
+FACT,Fertilizers and Chemicals Travancore Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,12534000000.0,-365200000.0,-619400000.0,-0.96
+FACT,Fertilizers and Chemicals Travancore Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,14838500000.0,361600000.0,31600000.0,0.05
+FACT,Fertilizers and Chemicals Travancore Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,15678400000.0,-514500000.0,-679000000.0,-1.05
+FACT,Fertilizers and Chemicals Travancore Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,16293000000.0,,,0.32
+FACT,Fertilizers and Chemicals Travancore Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,170300000.0,42800000.0,
+ALKEM,Alkem Laboratories Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,45519900000.0,8881100000.0,6753400000.0,56.48
+ALKEM,Alkem Laboratories Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,37401500000.0,6658600000.0,5199600000.0,43.49
+ALKEM,Alkem Laboratories Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,36033200000.0,4116300000.0,2364600000.0,19.77
+ALKEM,Alkem Laboratories Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,37368200000.0,7329900000.0,6360200000.0,53.19
+ALKEM,Alkem Laboratories Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,40009900000.0,8271600000.0,7650600000.0,63.99
+ALKEM,Alkem Laboratories Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,,
+BIOCON,Biocon Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,43889000000.0,2671000000.0,413000000.0,0.25
+BIOCON,Biocon Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,43360000000.0,2998000000.0,1411000000.0,0.87
+BIOCON,Biocon Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,45166000000.0,5069000000.0,1259000000.0,0.79
+BIOCON,Biocon Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,41730000000.0,3182000000.0,1438000000.0,1.08
+BIOCON,Biocon Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,42955000000.0,3624000000.0,845000000.0,0.66
+LUPIN,Lupin Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,78272600000.0,14715000000.0,11552600000.0,25.27
+LUPIN,Lupin Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,82768900000.0,20985100000.0,14150000000.0,30.95
+LUPIN,Lupin Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,74746600000.0,17242800000.0,14603400000.0,31.96
+LUPIN,Lupin Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,71675200000.0,18965300000.0,11755500000.0,25.74
+LUPIN,Lupin Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,70475100000.0,,,32.36
+LUPIN,Lupin Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,13423900000.0,12190300000.0,
+MCX,Multi Commodity Exchange of India Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,7996600000.0,5887100000.0,4545700000.0,17.83
+MCX,Multi Commodity Exchange of India Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,7020000000.0,4732800000.0,4134400000.0,16.21
+MCX,Multi Commodity Exchange of India Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,6470500000.0,5297700000.0,20.78
+MCX,Multi Commodity Exchange of India Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,6656200000.0,4732500000.0,4011200000.0,3.146
+MCX,Multi Commodity Exchange of India Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,3742300000.0,,,7.74
+MCX,Multi Commodity Exchange of India Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,3732100000.0,2243600000.0,2031900000.0,
+HINDCOPPER,Hindustan Copper Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,11752400000.0,,,5.36
+HINDCOPPER,Hindustan Copper Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,9365000000.0,4578700000.0,3523700000.0,3.64
+HINDCOPPER,Hindustan Copper Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,11560800000.0,5603300000.0,4442700000.0,4.59
+HINDCOPPER,Hindustan Copper Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,6873400000.0,1965800000.0,1562300000.0,1.62
+HINDCOPPER,Hindustan Copper Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,7180400000.0,2381600000.0,1837900000.0,1.89
+HINDCOPPER,Hindustan Copper Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,1707200000.0,1342500000.0,
+COROMANDEL,Coromandel International Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,102941300000.0,7900800000.0,5341700000.0,18.14
+COROMANDEL,Coromandel International Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,81647700000.0,5528900000.0,3808200000.0,12.93
+COROMANDEL,Coromandel International Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,60036600000.0,3230500000.0,1399300000.0,4.75
+COROMANDEL,Coromandel International Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,87794500000.0,6530900000.0,5058800000.0,17.17
+COROMANDEL,Coromandel International Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,96541300000.0,,,27.34
+COROMANDEL,Coromandel International Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,6615400000.0,5050100000.0,
+COROMANDEL,Coromandel International Limited,2025-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,,
+YESBANK,Yes Bank Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,47722300000.0,,10840800000.0,0.35
+YESBANK,Yes Bank Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,46559800000.0,,10718000000.0,0.34
+YESBANK,Yes Bank Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,44484400000.0,,10821900000.0,0.34
+YESBANK,Yes Bank Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,41792800000.0,,9565500000.0,0.3
+YESBANK,Yes Bank Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,6643100000.0,0.21
+YESBANK,Yes Bank Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,41942500000.0,,,
+GLENMARK,Glenmark Pharmaceuticals Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,42473280000.0,6833890000.0,2637830000.0,9.35
+GLENMARK,Glenmark Pharmaceuticals Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,40184830000.0,6316220000.0,4829240000.0,17.11
+GLENMARK,Glenmark Pharmaceuticals Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,37705860000.0,6146880000.0,3014140000.0,10.68
+GLENMARK,Glenmark Pharmaceuticals Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,39006150000.0,7153030000.0,4032130000.0,14.29
+GLENMARK,Glenmark Pharmaceuticals Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,60468700000.0,22183510000.0,6103530000.0,21.63
+GLENMARK,Glenmark Pharmaceuticals Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,,
+GLENMARK,Glenmark Pharmaceuticals Limited,2025-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,,
+NESTLEIND,Nestle India Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,67883400000.0,14230600000.0,10096100000.0,5.24
+NESTLEIND,Nestle India Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,63781800000.0,13503300000.0,9586800000.0,4.97
+NESTLEIND,Nestle India Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,67477900000.0,,,5.77
+NESTLEIND,Nestle India Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,56670400000.0,10276600000.0,9984200000.0,5.17
+NESTLEIND,Nestle India Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,56436100000.0,10693900000.0,,3.86
+NESTLEIND,Nestle India Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,9431900000.0,6465900000.0,
+NESTLEIND,Nestle India Limited,2025-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,8734900000.0,
+MARICO,Marico Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,38970000000.0,6450000000.0,5500000000.0,4.24
+MARICO,Marico Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,39570000000.0,7630000000.0,6300000000.0,4.86
+MARICO,Marico Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,33330000000.0,4610000000.0,3910000000.0,3.04
+MARICO,Marico Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,35370000000.0,5420000000.0,4470000000.0,3.45
+MARICO,Marico Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,34500000000.0,5130000000.0,4200000000.0,3.24
+HDFCAMC,HDFC Asset Management Company Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,11702200000.0,9091200000.0,7487300000.0,17.46
+HDFCAMC,HDFC Asset Management Company Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,10997200000.0,8299000000.0,8371300000.0,19.53
+HDFCAMC,HDFC Asset Management Company Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,10515100000.0,9040100000.0,6226600000.0,14.54
+HDFCAMC,HDFC Asset Management Company Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,10751000000.0,8580000000.0,7694200000.0,17.97
+HDFCAMC,HDFC Asset Management Company Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,10274000000.0,,,33.58
+HDFCAMC,HDFC Asset Management Company Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,7557400000.0,7475500000.0,
+HDFCAMC,HDFC Asset Management Company Limited,2025-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,,
+BEL,Bharat Electronics Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,73277200000.0,18695700000.0,15401900000.0,2.11
+BEL,Bharat Electronics Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,55469800000.0,12278500000.0,10543400000.0,1.44
+BEL,Bharat Electronics Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,102244300000.0,28087000000.0,22252200000.0,3.04
+BEL,Bharat Electronics Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,71538500000.0,19918000000.0,15791000000.0,2.16
+BEL,Bharat Electronics Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,57920900000.0,,,1.76
+BEL,Bharat Electronics Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,11174800000.0,9699100000.0,
+PERSISTENT,Persistent Systems Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,46639040000.0,4668080000.0,3515140000.0,22.42
+PERSISTENT,Persistent Systems Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,43032270000.0,5816080000.0,4830430000.0,30.88
+PERSISTENT,Persistent Systems Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,40559370000.0,6591640000.0,5292600000.0,33.83
+PERSISTENT,Persistent Systems Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,37782050000.0,6324850000.0,4394540000.0,28.15
+PERSISTENT,Persistent Systems Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,35807200000.0,,,30.31
+PERSISTENT,Persistent Systems Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,5178090000.0,4249360000.0,
+EICHERMOT,Eicher Motors Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,74217200000.0,14967100000.0,15733700000.0,57.31
+EICHERMOT,Eicher Motors Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,66324200000.0,13130700000.0,14625100000.0,53.3
+EICHERMOT,Eicher Motors Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,60800900000.0,12820200000.0,15199500000.0,55.41
+EICHERMOT,Eicher Motors Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,61140400000.0,13456200000.0,14206100000.0,51.79
+EICHERMOT,Eicher Motors Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,61715900000.0,13123400000.0,13694500000.0,49.93
+EICHERMOT,Eicher Motors Limited,2025-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,,
+ANTHEM,Anthem Biosciences Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,5940320000.0,2407850000.0,2114630000.0,3.75
+ANTHEM,Anthem Biosciences Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,4182180000.0,1205800000.0,1199410000.0,2.13
+ANTHEM,Anthem Biosciences Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,6109430000.0,2276240000.0,1897580000.0,3.38
+ANTHEM,Anthem Biosciences Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,4231530000.0,1226670000.0,928170000.0,1.65
+ANTHEM,Anthem Biosciences Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,5500270000.0,1844040000.0,1734280000.0,3.09
+ABB,ABB India Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,37381300000.0,5077100000.0,4425200000.0,20.89
+ABB,ABB India Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,35588700000.0,4078100000.0,3623000000.0,17.09
+ABB,ABB India Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,31840600000.0,3660400000.0,17836500000.0,84.18
+ABB,ABB India Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,35570100000.0,5066100000.0,4328500000.0,20.43
+ABB,ABB India Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,31301100000.0,4492600000.0,,19.31
+ABB,ABB India Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,3517400000.0,
+ABB,ABB India Limited,2025-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,,
+COFORGE,Coforge Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,61708000000.0,9847000000.0,5881000000.0,13.27
+COFORGE,Coforge Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,55277000000.0,8822000000.0,5186000000.0,12.34
+COFORGE,Coforge Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,44504000000.0,7368000000.0,6123000000.0,18.23
+COFORGE,Coforge Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,41881000000.0,5594000000.0,2502000000.0,7.45
+COFORGE,Coforge Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,40164000000.0,5870000000.0,,11.21
+COFORGE,Coforge Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,3174000000.0,
+BLUESTARCO,Blue Star Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,29309500000.0,1346700000.0,1239200000.0,6.03
+BLUESTARCO,Blue Star Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,33779200000.0,1183300000.0,1025000000.0,4.99
+BLUESTARCO,Blue Star Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,40720600000.0,2780300000.0,2270500000.0,11.05
+BLUESTARCO,Blue Star Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,29253100000.0,1748700000.0,806600000.0,3.92
+BLUESTARCO,Blue Star Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,24223700000.0,,,4.8
+BLUESTARCO,Blue Star Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,1586400000.0,1209600000.0,
+BLUESTARCO,Blue Star Limited,2025-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,,
+MARUTI,Maruti Suzuki India Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,533555000000.0,28042000000.0,24661000000.0,78.44
+MARUTI,Maruti Suzuki India Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,524698000000.0,25330000000.0,34469000000.0,109.63
+MARUTI,Maruti Suzuki India Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,524625000000.0,44102000000.0,36590000000.0,116.38
+MARUTI,Maruti Suzuki India Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,499041000000.0,38385000000.0,38791000000.0,123.38
+MARUTI,Maruti Suzuki India Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,423442000000.0,,,106.52
+MARUTI,Maruti Suzuki India Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,30666000000.0,37924000000.0,
+ENDURANCE,Endurance Technologies Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,47861800000.0,3205800000.0,2742900000.0,19.5
+ENDURANCE,Endurance Technologies Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,43148900000.0,3138900000.0,2445200000.0,17.38
+ENDURANCE,Endurance Technologies Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,40859500000.0,3559400000.0,2764500000.0,19.65
+ENDURANCE,Endurance Technologies Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,36082200000.0,2992200000.0,2216400000.0,15.76
+ENDURANCE,Endurance Technologies Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,35828200000.0,2968200000.0,2272700000.0,16.16
+INDHOTEL,The Indian Hotels Company Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,24843200000.0,5317500000.0,3494900000.0,2.46
+INDHOTEL,The Indian Hotels Company Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,23391900000.0,5101300000.0,3579000000.0,2.51
+INDHOTEL,The Indian Hotels Company Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,27652900000.0,8053100000.0,5998600000.0,4.21
+INDHOTEL,The Indian Hotels Company Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,28419600000.0,9255000000.0,9032300000.0,6.35
+INDHOTEL,The Indian Hotels Company Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,20408900000.0,,,2.0
+INDHOTEL,The Indian Hotels Company Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,4332800000.0,2963700000.0,
+INDHOTEL,The Indian Hotels Company Limited,2025-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,,
+MRF,MRF Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,86601900000.0,4877400000.0,3869900000.0,912.46
+MRF,MRF Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,84155000000.0,5429600000.0,4953500000.0,1167.97
+MRF,MRF Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,80442200000.0,8630400000.0,7022500000.0,1655.8
+MRF,MRF Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,80504300000.0,9612100000.0,6918300000.0,1631.233249
+MRF,MRF Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,73787200000.0,6804000000.0,5274300000.0,1243.6
+GVT&D,GE Vernova T&D India Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,20269800000.0,5375000000.0,4313900000.0,16.84
+GVT&D,GE Vernova T&D India Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,18361400000.0,4487100000.0,3629900000.0,14.18
+GVT&D,GE Vernova T&D India Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,16370800000.0,4328200000.0,3517700000.0,13.74
+GVT&D,GE Vernova T&D India Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,17006400000.0,4430700000.0,2908000000.0,11.6
+GVT&D,GE Vernova T&D India Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,15384600000.0,,,11.7
+GVT&D,GE Vernova T&D India Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,3764600000.0,2912000000.0,
+NAM-INDIA,Nippon Life India Asset Management Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,7957500000.0,5250600000.0,3243700000.0,5.07
+NAM-INDIA,Nippon Life India Asset Management Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,7668700000.0,4958500000.0,5037000000.0,7.89
+NAM-INDIA,Nippon Life India Asset Management Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,7387300000.0,4949500000.0,3847200000.0,6.04
+NAM-INDIA,Nippon Life India Asset Management Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,7052800000.0,4592700000.0,4039000000.0,6.34
+NAM-INDIA,Nippon Life India Asset Management Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,6581200000.0,,,5.42
+NAM-INDIA,Nippon Life India Asset Management Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,3796900000.0,3961200000.0,
+TRENT,Trent Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,58731400000.0,6582900000.0,4637700000.0,8.7
+TRENT,Trent Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,57547100000.0,7187400000.0,5190100000.0,9.73
+TRENT,Trent Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,50279900000.0,5507900000.0,4003300000.0,7.506667
+TRENT,Trent Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,53450600000.0,7143300000.0,5127700000.0,9.613333
+TRENT,Trent Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,48176800000.0,4921500000.0,3768600000.0,10.6
+BAJAJ-AUTO,Bajaj Auto Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,251255600000.0,44868900000.0,34361000000.0,124.6
+BAJAJ-AUTO,Bajaj Auto Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,216888300000.0,41263200000.0,32256300000.0,115.5
+BAJAJ-AUTO,Bajaj Auto Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,178324600000.0,27862900000.0,36619200000.0,131.1
+BAJAJ-AUTO,Bajaj Auto Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,162044500000.0,36104900000.0,27498200000.0,98.5
+BAJAJ-AUTO,Bajaj Auto Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,157347400000.0,33441700000.0,21220300000.0,76.0
+NMDC,NMDC Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,66382300000.0,17896300000.0,16685300000.0,1.9
+NMDC,NMDC Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,67952500000.0,23654100000.0,19763300000.0,2.25
+NMDC,NMDC Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,113431300000.0,24919000000.0,20272300000.0,2.31
+NMDC,NMDC Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,76107900000.0,20372100000.0,17565900000.0,2.0
+NMDC,NMDC Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,63781100000.0,18832700000.0,,1.93
+NMDC,NMDC Limited,2025-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,,,19677400000.0,
+HUDCO,Housing & Urban Development Corporation Limited,2026-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,40404200000.0,,9110400000.0,4.55
+HUDCO,Housing & Urban Development Corporation Limited,2026-06-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,37171700000.0,,8511100000.0,4.25
+HUDCO,Housing & Urban Development Corporation Limited,2026-03-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,35628600000.0,,19813100000.0,9.9
+HUDCO,Housing & Urban Development Corporation Limited,2025-12-31,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,34312000000.0,,7130000000.0,3.56
+HUDCO,Housing & Urban Development Corporation Limited,2025-09-30,quarterly,Yahoo Finance via yfinance,2026-12-20T09:20:42+00:00,32190300000.0,,7098300000.0,3.55
