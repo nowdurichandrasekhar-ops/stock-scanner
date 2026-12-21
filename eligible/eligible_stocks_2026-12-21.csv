@@ -1,0 +1,25 @@
+row_number,name,company_name,isin,nse_symbol,nse_series,bse_code,bse_group,amfi_category,surveillance_check
+19,Hindustan Aeronautics Ltd,Hindustan Aeronautics Limited,INE066F01020,HAL,EQ,541154,A,Large Cap,ASM_GSM_not_checked
+30,Multi Comm. Exc.,Multi Commodity Exchange of India Limited,INE745G01043,MCX,EQ,534091,A,Mid Cap,ASM_GSM_not_checked
+34,Lupin,Lupin Limited,INE326A01037,LUPIN,EQ,500257,A,Mid Cap,ASM_GSM_not_checked
+38,Hindustan Copper,Hindustan Copper Limited,INE531E01026,HINDCOPPER,EQ,513599,A,Mid Cap,ASM_GSM_not_checked
+58,Glenmark Pharma.,Glenmark Pharmaceuticals Limited,INE935A01035,GLENMARK,EQ,532296,A,Mid Cap,ASM_GSM_not_checked
+62,BSE,BSE Limited,INE118H01025,BSE,EQ,,,Large Cap,ASM_GSM_not_checked
+65,Marico,Marico Limited,INE196A01026,MARICO,EQ,531642,A,Mid Cap,ASM_GSM_not_checked
+66,HDFC AMC,HDFC Asset Management Company Limited,INE127D01025,HDFCAMC,EQ,541729,A,Large Cap,ASM_GSM_not_checked
+70,Billionbrains,Billionbrains Garage Ventures Limited,INE0HOQ01053,GROWW,EQ,544603,B,Large Cap,ASM_GSM_not_checked
+71,Bharat Electron,Bharat Electronics Limited,INE263A01024,BEL,EQ,500049,A,Large Cap,ASM_GSM_not_checked
+79,Eicher Motors,Eicher Motors Limited,INE066A01021,EICHERMOT,EQ,505200,A,Large Cap,ASM_GSM_not_checked
+80,Anthem Bioscienc,Anthem Biosciences Limited,INE0CZ201020,ANTHEM,EQ,544449,A,Mid Cap,ASM_GSM_not_checked
+81,A B B,ABB India Limited,INE117A01022,ABB,EQ,500002,A,Large Cap,ASM_GSM_not_checked
+96,Coforge,Coforge Limited,INE591G01025,COFORGE,EQ,532541,A,Mid Cap,ASM_GSM_not_checked
+104,Bosch,Bosch Limited,INE323A01026,BOSCHLTD,EQ,500530,A,Mid Cap,ASM_GSM_not_checked
+117,Maruti Suzuki,Maruti Suzuki India Limited,INE585B01010,MARUTI,EQ,532500,A,Large Cap,ASM_GSM_not_checked
+121,Endurance Tech.,Endurance Technologies Limited,INE913H01037,ENDURANCE,EQ,540153,A,Mid Cap,ASM_GSM_not_checked
+129,Lodha Developers,Lodha Developers Limited,INE670K01029,LODHA,EQ,543287,A,Mid Cap,ASM_GSM_not_checked
+139,GE Vernova T&D,GE Vernova T&D India Limited,INE200A01026,GVT&D,EQ,522275,A,Mid Cap,ASM_GSM_not_checked
+140,Nippon Life Ind.,Nippon Life India Asset Management Limited,INE298J01013,NAM-INDIA,EQ,540767,A,Mid Cap,ASM_GSM_not_checked
+144,Trent,Trent Limited,INE849A01020,TRENT,EQ,500251,A,Large Cap,ASM_GSM_not_checked
+145,Bajaj Auto,Bajaj Auto Limited,INE917I01010,BAJAJ-AUTO,EQ,532977,A,Large Cap,ASM_GSM_not_checked
+161,NMDC,NMDC Limited,INE584A01023,NMDC,EQ,526371,A,Mid Cap,ASM_GSM_not_checked
+179,H U D C O,Housing & Urban Development Corporation Limited,INE031A01017,HUDCO,EQ,540530,A,Mid Cap,ASM_GSM_not_checked
