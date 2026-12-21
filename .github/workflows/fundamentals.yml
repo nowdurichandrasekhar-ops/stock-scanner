@@ -1,35 +1,42 @@
 name: Fundamental analysis
 on:
-  schedule:
-    - cron: "45 13 * * 1-5" # 7:15 PM IST, Monday-Friday (GitHub Actions UTC)
+  push:
+    paths:
+      - "data/screen/**"
+      - "data/screener/**"
+      - "data/name_aliases.csv"
+  workflow_run:
+    workflows: ["Build eligible stocks"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: fundamentals-main
+  group: fundamentals
   cancel-in-progress: false
 jobs:
   fundamentals:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 20
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: requirements-fundamentals.txt
-      - name: Install dependencies
-        run: pip install -r requirements-fundamentals.txt
-      - name: Run independent fundamental analysis
-        run: python src/fundamental_analysis.py
-      - name: Commit fundamental outputs
+          cache-dependency-path: requirements-screener.txt
+      - run: pip install -r requirements-screener.txt
+      - name: Run tests
+        run: python -m pytest -q tests/test_fundamentals.py tests/test_screener_fundamentals.py
+      - name: Build fundamental analysis
+        run: python src/fundamentals.py
+      - name: Save outputs
         run: |
           git config user.name "fundamentals-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/fundamentals/annual_financials.csv data/fundamentals/quarterly_results.csv
           git add -f output/fundamental_analysis.csv output/fundamental_issues.csv output/fundamental_summary.json
-          git diff --cached --quiet || git commit -m "Update fundamental analysis $(date -u +%F)"
+          [ -d data/fundamentals ] && git add -f data/fundamentals || true
+          git diff --cached --quiet || git commit -m "Fundamental analysis $(TZ=Asia/Kolkata date +%F)"
+          git pull --rebase
           git push
