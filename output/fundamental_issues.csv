@@ -1,7 +1,6 @@
 symbol,issue,detail
 ,screen_columns_missing,"Exp Qtr Sales Var, Rs.Cr.|Div 5Yrs, Rs.Cr.|NP Qtr"
 ,percentages_rounded_to_whole_numbers,"growth, margin, ROE and ROCE columns are whole percentages; scores near a threshold are approximate"
-HAL,not_found_in_screen_file,unmatched (add to name_aliases.csv if it is the same company)
-HAL,no_fundamental_data,stock not found in any supplied file
-GLENMARK,pe_inconsistent_with_eps,P/E 45.8 vs price/EPS 64.5 (different profit definitions or a bad cell)
+LTTS,not_found_in_screen_file,unmatched (add to name_aliases.csv if it is the same company)
+LTTS,no_fundamental_data,stock not found in any supplied file
 ABB,pe_inconsistent_with_eps,P/E 101.6 vs price/EPS 52.7 (different profit definitions or a bad cell)

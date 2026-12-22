@@ -1,16 +1,16 @@
 {
-  "run_at_utc": "2026-12-21T14:16:33+00:00",
+  "run_at_utc": "2026-12-22T11:43:53+00:00",
   "status": "partial",
-  "eligible_symbols": 24,
-  "symbols_with_score": 23,
-  "symbols_found_in_screen": 23,
+  "eligible_symbols": 22,
+  "symbols_with_score": 21,
+  "symbols_found_in_screen": 21,
   "workbooks_matched": 0,
   "screen_file": "Nifty_500_211226_data.xlsx",
   "name_matches_to_confirm": [],
   "not_in_any_file": [
-    "HAL"
+    "LTTS"
   ],
-  "issue_count": 6,
+  "issue_count": 5,
   "sources": [
     "Screener.in screen export, downloaded by the user",
     "Screener.in 'Export to Excel' (Data Sheet), downloaded by the user"
