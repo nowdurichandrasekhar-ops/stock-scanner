@@ -1,0 +1,21 @@
+row_number,name,company_name,isin,nse_symbol,nse_series,bse_code,bse_group,amfi_category,surveillance_check
+21,Lupin,Lupin Limited,INE326A01037,LUPIN,EQ,500257,A,Mid Cap,ASM_GSM_not_checked
+24,Multi Comm. Exc.,Multi Commodity Exchange of India Limited,INE745G01043,MCX,EQ,534091,A,Mid Cap,ASM_GSM_not_checked
+25,Hindustan Copper,Hindustan Copper Limited,INE531E01026,HINDCOPPER,EQ,513599,A,Mid Cap,ASM_GSM_not_checked
+45,BSE,BSE Limited,INE118H01025,BSE,EQ,,,Large Cap,ASM_GSM_not_checked
+46,Marico,Marico Limited,INE196A01026,MARICO,EQ,531642,A,Mid Cap,ASM_GSM_not_checked
+49,Billionbrains,Billionbrains Garage Ventures Limited,INE0HOQ01053,GROWW,EQ,544603,B,Large Cap,ASM_GSM_not_checked
+50,Bharat Electron,Bharat Electronics Limited,INE263A01024,BEL,EQ,500049,A,Large Cap,ASM_GSM_not_checked
+58,Eicher Motors,Eicher Motors Limited,INE066A01021,EICHERMOT,EQ,505200,A,Large Cap,ASM_GSM_not_checked
+59,Anthem Bioscienc,Anthem Biosciences Limited,INE0CZ201020,ANTHEM,EQ,544449,A,Mid Cap,ASM_GSM_not_checked
+60,A B B,ABB India Limited,INE117A01022,ABB,EQ,500002,A,Large Cap,ASM_GSM_not_checked
+70,Coforge,Coforge Limited,INE591G01025,COFORGE,EQ,532541,A,Mid Cap,ASM_GSM_not_checked
+92,Endurance Tech.,Endurance Technologies Limited,INE913H01037,ENDURANCE,EQ,540153,A,Mid Cap,ASM_GSM_not_checked
+98,Lodha Developers,Lodha Developers Limited,INE670K01029,LODHA,EQ,543287,A,Mid Cap,ASM_GSM_not_checked
+100,MRF,MRF Limited,INE883A01011,MRF,EQ,500290,A,Mid Cap,ASM_GSM_not_checked
+109,GE Vernova T&D,GE Vernova T&D India Limited,INE200A01026,GVT&D,EQ,522275,A,Mid Cap,ASM_GSM_not_checked
+110,Nippon Life Ind.,Nippon Life India Asset Management Limited,INE298J01013,NAM-INDIA,EQ,540767,A,Mid Cap,ASM_GSM_not_checked
+115,Trent,Trent Limited,INE849A01020,TRENT,EQ,500251,A,Large Cap,ASM_GSM_not_checked
+116,Bajaj Auto,Bajaj Auto Limited,INE917I01010,BAJAJ-AUTO,EQ,532977,A,Large Cap,ASM_GSM_not_checked
+133,NMDC,NMDC Limited,INE584A01023,NMDC,EQ,526371,A,Mid Cap,ASM_GSM_not_checked
+151,H U D C O,Housing & Urban Development Corporation Limited,INE031A01017,HUDCO,EQ,540530,A,Mid Cap,ASM_GSM_not_checked

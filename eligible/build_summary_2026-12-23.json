@@ -1,0 +1,38 @@
+{
+  "build_date": "2026-12-23",
+  "built_at": "2026-12-23T17:12:50+05:30",
+  "source": {
+    "source_file": "ALL_STOCKS.csv",
+    "sha256": "2eb29ef028b0edadc8f88f3c3ac974e5f1f3bb817d56a732948cd7f87643cacb",
+    "git_commit_sha": "8914edb787a328f693e7881feab63afdb6f7dc14",
+    "data_rows": 150
+  },
+  "eligible": 20,
+  "excluded": 130,
+  "exclusion_reasons": {
+    "not_in_amfi_large_or_mid": 11,
+    "not_ordinary_equity": 1,
+    "small_cap": 81,
+    "unmatched_excluded_by_user": 37
+  },
+  "needs_manual_review": [],
+  "amfi_stock_count": 5427,
+  "surveillance": "ASM/GSM lists not checked",
+  "reference_files": {
+    "nse": {
+      "file": "EQUITY_L.csv",
+      "age_days": 0,
+      "stale": false
+    },
+    "bse": {
+      "file": "Equity.csv",
+      "age_days": 0,
+      "stale": false
+    },
+    "amfi": {
+      "file": "AverageMarketCapitalization30Jun2026.pdf",
+      "age_days": 0,
+      "stale": false
+    }
+  }
+}
