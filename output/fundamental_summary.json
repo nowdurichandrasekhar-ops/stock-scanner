@@ -1,16 +1,14 @@
 {
-  "run_at_utc": "2026-12-22T11:43:53+00:00",
-  "status": "partial",
-  "eligible_symbols": 22,
-  "symbols_with_score": 21,
-  "symbols_found_in_screen": 21,
+  "run_at_utc": "2026-12-23T11:43:19+00:00",
+  "status": "ok",
+  "eligible_symbols": 20,
+  "symbols_with_score": 20,
+  "symbols_found_in_screen": 20,
   "workbooks_matched": 0,
   "screen_file": "Nifty_500_211226_data.xlsx",
   "name_matches_to_confirm": [],
-  "not_in_any_file": [
-    "LTTS"
-  ],
-  "issue_count": 5,
+  "not_in_any_file": [],
+  "issue_count": 3,
   "sources": [
     "Screener.in screen export, downloaded by the user",
     "Screener.in 'Export to Excel' (Data Sheet), downloaded by the user"
