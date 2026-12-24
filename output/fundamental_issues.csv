@@ -1,4 +1,5 @@
 symbol,issue,detail
 ,screen_columns_missing,"Exp Qtr Sales Var, Rs.Cr.|Div 5Yrs, Rs.Cr.|NP Qtr"
 ,percentages_rounded_to_whole_numbers,"growth, margin, ROE and ROCE columns are whole percentages; scores near a threshold are approximate"
+YESBANK,pe_inconsistent_with_eps,P/E 13.8 vs price/EPS 18.5 (different profit definitions or a bad cell)
 ABB,pe_inconsistent_with_eps,P/E 101.6 vs price/EPS 52.7 (different profit definitions or a bad cell)
