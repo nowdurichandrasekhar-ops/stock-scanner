@@ -1,54 +1,61 @@
 ﻿symbol,name,scan_count,scans
-VADILALIND,Vadilal Industries Limited,4,Chartink - Early Momentum; Chartink - VCP Breakout; Chartink - Swing Bullish Setup; Chartink - Consolidation Breakout
-CYIENTDLM,Cyient DLM Ltd,4,Chartink - Early Momentum; Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
-PNBGILTS,Pnb Gilts Limited,3,Chartink - Early Momentum; Chartink - VCP Breakout; Chartink - Swing Bullish Setup
-LIQUIDSHRI,Shriram Nifty 1D Rate Liquid ETF,3,Chartink - VCP Breakout; Chartink - Swing Bullish Setup; Chartink - Consolidation Breakout
-AJAXENGG,Ajax Engineering Ltd,3,Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
-ZIMLAB,Zim Laboratories Ltd,3,Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
-SJVN,Sjvn Limited,3,Chartink - High Volume Breakout; Chartink - Swing Bullish Setup; Screener - Big Volume Breakout
-BECTORFOOD,Mrs Bectors Food Specialities Ltd,2,Chartink - Early Momentum; Chartink - VCP Breakout
-LUMAXTECH,Lumax Auto Technologies Limited,2,Chartink - VCP Breakout; Chartink - Swing Bullish Setup
-AEGISLOG,Aegis Logistics Ltd,2,Chartink - VCP Breakout; Chartink - Swing Bullish Setup
-HARSHA,Harsha Engineers International Ltd,2,Chartink - VCP Breakout; Chartink - Swing Bullish Setup
+MANGLMCEM,Mangalam Cement Limited,5,Chartink - Early Momentum; Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup; Screener - Big Volume Breakout
+NRAIL,N R Agarwal Industries Ltd,4,Chartink - Early Momentum; Chartink - VCP Breakout; Chartink - Swing Bullish Setup; Screener - Big Volume Breakout
+FINEORG,Fine Organic Industries Ltd,4,Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup; Screener - Big Volume Breakout
+REGAAL,Regaal Resources Ltd,3,Chartink - Early Momentum; Chartink - VCP Breakout; Screener - Big Volume Breakout
+SYSTMTXC,Systematix Corporate Services Ltd,3,Chartink - Early Momentum; Chartink - VCP Breakout; Chartink - Swing Bullish Setup
+CRESTO,CRESTO TECHNO LIMITED,3,Chartink - Early Momentum; Chartink - VCP Breakout; Chartink - Swing Bullish Setup
+ASTRAMICRO,Astra Microwave Products Limited,3,Chartink - VCP Breakout; Chartink - Swing Bullish Setup; Screener - High Probability
+SYMBIOTEC,Symbiotec Pharmalab Ltd,3,Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
+TOTAL,Total Transport Systems Ltd,3,Chartink - VCP Breakout; Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
+YESBANK,Yes Bank Limited,3,Chartink - High Volume Breakout; Chartink - Swing Bullish Setup; Screener - Big Volume Breakout
+TPLPLASTEH,Tpl Plastech Limited,2,Chartink - Early Momentum; Chartink - VCP Breakout
+AJAXENGG,Ajax Engineering Ltd,2,Chartink - VCP Breakout; Chartink - Swing Bullish Setup
+ENGINERSIN,Engineers India Limited,2,Chartink - VCP Breakout; Chartink - Swing Bullish Setup
+KSCL,Kaveri Seed Company Limited,2,Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
 LINCOLN,Lincoln Pharmaceuticals Limited,2,Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
-APOORVA,Apoorva Leasing Finance & Investment Co Ltd,2,Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
-ECLERX,Eclerx Services Limited,2,Chartink - Swing Bullish Setup; Screener - High Probability
-CHALET,Chalet Hotels Ltd,2,Chartink - Swing Bullish Setup; Screener - Big Volume Breakout
-NATCOPHARM,Natco Pharma Limited,2,Chartink - Swing Bullish Setup; Screener - High Probability
-TEMPSENS,Tempsens Instruments (India) Ltd,2,Chartink - Swing Bullish Setup; Screener - High Probability
-BOROSCI,Borosil Scientific Ltd,2,Chartink - Swing Bullish Setup; Chartink - Consolidation Breakout
+TRUALT,TruAlt Bioenergy Ltd,2,Chartink - High Volume Breakout; Screener - Big Volume Breakout
+AVROIND,Avro India Ltd,2,Chartink - High Volume Breakout; Chartink - Swing Bullish Setup
 KRISHNADEF,Krishna Defence,2,Screener - High Probability; Screener - Long Term Stocks
-LUPIN,Lupin,2,Screener - High Probability; Screener - Sales Profit Growth
-SJS,SJS Enterprises,2,Screener - High Probability; Screener - Sales Profit Growth
+BLS,BLS Internat.,2,Screener - High Probability; Screener - Multibagger Stocks
+FRONTSP,Frontier Springs,2,Screener - Multibagger Stocks; Screener - Long Term Stocks
 TIPSMUSIC,Tips Music,2,Screener - Sales Profit Growth; Screener - Long Term Stocks
 MCX,Multi Comm. Exc.,2,Screener - Sales Profit Growth; Screener - Long Term Stocks
 HINDCOPPER,Hindustan Copper,2,Screener - Sales Profit Growth; Screener - Long Term Stocks
 SANDUMA,Sandur Manganese,2,Screener - Strong Stocks; Screener - Long Term Stocks
-DEFENCE,DEFENCE,1,Chartink - VCP Breakout
-GROWWHOSPI,GROWWHOSPI,1,Chartink - VCP Breakout
-ROLLT,Rollatainers Limited,1,Chartink - VCP Breakout
-YASHO,Yasho Industries Ltd,1,Chartink - High Volume Breakout
-KSCL,Kaveri Seed Company Limited,1,Chartink - High Volume Breakout
-JBMA,Jbm Auto Limited,1,Chartink - High Volume Breakout
-ATULAUTO,Atul Auto Limited,1,Chartink - High Volume Breakout
-SAICAPI,Sai Capital Ltd,1,Chartink - High Volume Breakout
-TEXINFRA,Texmaco Infrastructure & Holdings Limited,1,Chartink - High Volume Breakout
-KLBRENG-B,Kilburn Engineering Ltd,1,Chartink - Swing Bullish Setup
-RUNWALENTR,Runwal Enterprises Ltd,1,Chartink - Swing Bullish Setup
-LOYALTEX,Loyal Textile Mills Ltd,1,Chartink - Swing Bullish Setup
-MARKOLINES,Markolines Pavement Technologies Ltd,1,Chartink - Swing Bullish Setup
-AUSOMENT,Ausom Enterprise Limited,1,Chartink - Swing Bullish Setup
-AVROIND,Avro India Ltd,1,Chartink - Swing Bullish Setup
-THELEELA,Leela Palaces Hotels,1,Screener - Big Volume Breakout
+SUDARSCHEM,Sudarshan Chemical Industries Limited,1,Chartink - Early Momentum
+NEPHROPLUS,Nephrocare Health Services Ltd,1,Chartink - Early Momentum
+HTMEDIA,Ht Media Limited,1,Chartink - Early Momentum
+TCPLPACK,TCPL Packaging Ltd,1,Chartink - VCP Breakout
+LIQUIDSHRI,Shriram Nifty 1D Rate Liquid ETF,1,Chartink - VCP Breakout
+LIQUIDBETA,UTI Nifty 1D Rate Liquid ETF - Growth,1,Chartink - VCP Breakout
+AEGISVOPAK,Aegis Vopak Terminals Ltd,1,Chartink - VCP Breakout
+SAICAPI,Sai Capital Ltd,1,Chartink - VCP Breakout
+BBL,Bharat Bijlee Limited,1,Chartink - High Volume Breakout
+VINATIORGA,Vinati Organics Limited,1,Chartink - High Volume Breakout
+SUPREME,Supreme Holdings & Hospitality Ltd,1,Chartink - High Volume Breakout
+SURANASOL,Surana Solar Limited,1,Chartink - High Volume Breakout
+DIAMONDYD,Prataap Snacks Ltd,1,Chartink - Swing Bullish Setup
+RELIGARE,Religare Enterprises Limited,1,Chartink - Swing Bullish Setup
+CGVAK,CG-VAK Software & Exports Ltd,1,Chartink - Swing Bullish Setup
+SRD,Shankar Lal Rampal Dye-Chem Ltd,1,Chartink - Swing Bullish Setup
+INDTONER,Indian Toners & Developers Ltd,1,Chartink - Swing Bullish Setup
+RMDRIP,R M Drip & Sprinklers Systems Ltd,1,Chartink - Swing Bullish Setup
+MINALIND,Minal Industries Ltd,1,Chartink - Swing Bullish Setup
+OBCL,Orissa Bengal Carrier Ltd,1,Chartink - Consolidation Breakout
+JUBLINGREA,Jubilant Ingrev.,1,Screener - Big Volume Breakout
 ICICIAMC,ICICI AMC,1,Screener - High Probability
-IGIL,International Gemological,1,Screener - High Probability
 BSE,BSE,1,Screener - High Probability
 MARICO,Marico,1,Screener - High Probability
 SAHANA,Sahana Systems,1,Screener - High Probability
+DPABHUSHAN,D.P. Abhushan,1,Screener - High Probability
+PRIZOR,Prizor Viztech,1,Screener - High Probability
 CMPDI,Central Mine Pla,1,Screener - High Probability
+526775,Valiant Commun.,1,Screener - High Probability
 GROWW,Billionbrains,1,Screener - High Probability
-BEL,Bharat Electron,1,Screener - High Probability
+MKJEWELS,M. K. Sons Fine,1,Screener - High Probability
 SEDEMAC,Sedemac Mechatro,1,Screener - High Probability
+ECLERX,eClerx Services,1,Screener - High Probability
 TRITURBINE,Triveni Turbine,1,Screener - High Probability
 544844,Poojaa Precision Engg.,1,Screener - High Probability
 CORONA,Corona Remedies,1,Screener - High Probability
@@ -57,70 +64,74 @@ QPOWER,Quality Power El,1,Screener - High Probability
 ACE,Action Const.Eq.,1,Screener - High Probability
 EICHERMOT,Eicher Motors,1,Screener - High Probability
 ANTHEM,Anthem Bioscienc,1,Screener - High Probability
+KIRLPNU,Kirl.Pneumatic,1,Screener - High Probability
 ABB,A B B,1,Screener - High Probability
-ARROWGREEN,Arrow Greentech,1,Screener - High Probability
-KFINTECH,KFin Technolog.,1,Screener - High Probability
-CPPLUS,Aditya Infotech,1,Screener - High Probability
 RUBICON,Rubicon Research,1,Screener - High Probability
 SUDEEPPHRM,Sudeep Pharma,1,Screener - High Probability
+FUSIONCX,Fusion CX Ltd,1,Screener - High Probability
+NEULANDLAB,Neuland Labs.,1,Screener - High Probability
 CARERATING,CARE Ratings,1,Screener - High Probability
 PANACHE,Panache Digilife,1,Screener - High Probability
+JAINREC,Jain Resource,1,Screener - High Probability
 SYNCOMF,Syncom Formul.,1,Screener - High Probability
-EMCURE,Emcure Pharma,1,Screener - High Probability
-COFORGE,Coforge,1,Screener - High Probability
 543920,CFF Fluid,1,Screener - High Probability
+543542,Kesar India,1,Screener - High Probability
 KOVAI,Kovai Medical,1,Screener - High Probability
 TINNARUBR,Tinna Rubber,1,Screener - High Probability
 ARYAMAN,Aryaman Fin.Serv,1,Screener - High Probability
 NDRAUTO,NDR Auto Compon.,1,Screener - High Probability
 DIVISLAB,Divi's Lab.,1,Screener - High Probability
-FREDUN,Fredun Pharma,1,Screener - High Probability
+BOSCHLTD,Bosch,1,Screener - High Probability
+RENTOMOJO,Rentomojo,1,Screener - High Probability
 KSHINTL,KSH International,1,Screener - High Probability
-OLECTRA,Olectra Greentec,1,Screener - High Probability
-NAVINFLUOR,Navin Fluo.Intl.,1,Screener - High Probability
+VENUSPIPES,Venus Pipes,1,Screener - High Probability
+ZYDUSLIFE,Zydus Lifesci.,1,Screener - High Probability
 SHRIPISTON,SPR Auto Technologies,1,Screener - High Probability
-FERMENTA,Fermenta Biotec.,1,Screener - High Probability
-ASTRAMICRO,Astra Microwave,1,Screener - High Probability
-OBSCP,OBSC Perfection,1,Screener - High Probability
+SUNPHARMA,Sun Pharma.Inds.,1,Screener - High Probability
+VIJAYA,Vijaya Diagnost.,1,Screener - High Probability
 AVALON,Avalon Tech,1,Screener - High Probability
 HONASA,Honasa Consumer,1,Screener - High Probability
-BETA,Beta Drugs Ltd,1,Screener - High Probability
 SAMBHV,Sambhv Steel,1,Screener - High Probability
 AEROFLEX,Aeroflex,1,Screener - High Probability
 INDGN,Indegene,1,Screener - High Probability
+NGLFINE,NGL Fine Chem,1,Screener - High Probability
 TALBROAUTO,Talbros Auto.,1,Screener - High Probability
+TEMPSENS,Tempsens Instruments,1,Screener - High Probability
+METROPOLIS,Metropolis Healt,1,Screener - High Probability
 ENDURANCE,Endurance Tech.,1,Screener - High Probability
+OMNI,Omnitech Engg.,1,Screener - High Probability
+NATCOPHARM,Natco Pharma,1,Screener - High Probability
 MEDANTA,Global Health,1,Screener - High Probability
 PARAS,Paras Defence,1,Screener - High Probability
-FSL,Firstsour.Solu.,1,Screener - High Probability
 SYRMA,Syrma SGS Tech.,1,Screener - High Probability
 DODLA,Dodla Dairy,1,Screener - High Probability
-LODHA,Lodha Developers,1,Screener - High Probability
+TIMETECHNO,Time Technoplast,1,Screener - High Probability
 DIFFNKG,Diffusion Eng,1,Screener - High Probability
 MRF,MRF,1,Screener - High Probability
 EMUDHRA,eMudhra,1,Screener - High Probability
-AEROPLANE,A C J K Exports,1,Screener - High Probability
 GALAPREC,Gala Precis. Eng,1,Screener - High Probability
-LAXMIDENTL,Laxmi Dental,1,Screener - High Probability
 544900,Complete Sports and Management,1,Screener - Multibagger Stocks
 VIVIDEL,Vivid Electromech,1,Screener - Multibagger Stocks
 544980,SJP Ultrasonics,1,Screener - Multibagger Stocks
-BLS,BLS Internat.,1,Screener - Multibagger Stocks
 GVT&D,GE Vernova T&D,1,Screener - Sales Profit Growth
 NAM-INDIA,Nippon Life Ind.,1,Screener - Sales Profit Growth
 FORCEMOT,Force Motors,1,Screener - Sales Profit Growth
 ACUTAAS,Acutaas Chemical,1,Screener - Sales Profit Growth
 BANCOINDIA,Banco Products,1,Screener - Sales Profit Growth
 SHAILY,Shaily Engineer.,1,Screener - Sales Profit Growth
+LUPIN,Lupin,1,Screener - Sales Profit Growth
+SJS,SJS Enterprises,1,Screener - Sales Profit Growth
 TRENT,Trent,1,Screener - Sales Profit Growth
 BAJAJ-AUTO,Bajaj Auto,1,Screener - Sales Profit Growth
 PRIVISCL,Privi Speci.,1,Screener - Sales Profit Growth
 GENXAI,GenXAI Analytics,1,Screener - Strong Stocks
+AIRPRO,Airpro Technology India,1,Screener - Strong Stocks
 FASCINATE,Fascinate Textiles,1,Screener - Strong Stocks
 545020,Vectras Enprocon,1,Screener - Strong Stocks
 544805,Jivial Industrie,1,Screener - Strong Stocks
 GARUDA,Garuda Cons,1,Screener - Strong Stocks
 526727,Garnet Construct,1,Screener - Strong Stocks
+ADISOFT,Adisoft Technol.,1,Screener - Strong Stocks
 VIGOR,Vigor Plast,1,Screener - Strong Stocks
 VGINFOTECH,Virtual Galaxy,1,Screener - Strong Stocks
 BORANA,Borana Weaves,1,Screener - Strong Stocks
