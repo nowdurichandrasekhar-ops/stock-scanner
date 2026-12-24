@@ -1,0 +1,141 @@
+row_number,name,company_name,isin,nse_symbol,nse_series,bse_code,bse_group,amfi_category,exclusion_reason
+2,Mangalam Cement Limited,Mangalam Cement Limited,INE347A01017,MANGLMCEM,EQ,502157,B,Small Cap,small_cap
+3,N R Agarwal Industries Ltd,N R Agarwal Industries Limited,INE740D01017,NRAIL,EQ,516082,B,Small Cap,small_cap
+4,Fine Organic Industries Ltd,Fine Organic Industries Limited,INE686Y01026,FINEORG,EQ,541557,A,Small Cap,small_cap
+5,Regaal Resources Ltd,Regaal Resources Limited,INE0MHO01029,REGAAL,EQ,544485,B,Small Cap,small_cap
+6,Systematix Corporate Services Ltd,Systematix Corporate Services Limited,INE356B01024,SYSTMTXC,EQ,526506,B,Small Cap,small_cap
+7,CRESTO TECHNO LIMITED,CRESTO TECHNO LIMITED,INE203Y01012,CRESTO,BE,,,Small Cap,small_cap
+8,Astra Microwave Products Limited,Astra Microwave Products Limited,INE386C01029,ASTRAMICRO,EQ,532493,A,Small Cap,small_cap
+9,Symbiotec Pharmalab Ltd,Symbiotec Pharmalab Limited,INE899I01028,SYMBIOTEC,EQ,544889,B,,not_in_amfi_large_or_mid
+10,Total Transport Systems Ltd,Total Transport Systems Limited,INE336X01012,TOTAL,BE,,,Small Cap,small_cap
+12,Tpl Plastech Limited,TPL Plastech Limited,INE413G01022,TPLPLASTEH,EQ,526582,B,Small Cap,small_cap
+13,Ajax Engineering Ltd,Ajax Engineering Limited,INE274Y01021,AJAXENGG,EQ,544356,B,Small Cap,small_cap
+14,Engineers India Limited,Engineers India Limited,INE510A01028,ENGINERSIN,EQ,532178,A,Small Cap,small_cap
+15,Kaveri Seed Company Limited,Kaveri Seed Company Limited,INE455I01029,KSCL,EQ,532899,B,Small Cap,small_cap
+16,Lincoln Pharmaceuticals Limited,Lincoln Pharmaceuticals Limited,INE405C01035,LINCOLN,EQ,531633,B,Small Cap,small_cap
+17,TruAlt Bioenergy Ltd,TruAlt Bioenergy Limited,INE0MWH01014,TRUALT,EQ,544545,B,,not_in_amfi_large_or_mid
+18,Avro India Ltd,AVRO INDIA LIMITED,INE652Z01025,AVROIND,EQ,543512,B,Small Cap,small_cap
+19,Krishna Defence,Krishna Defence And Allied Industries Limited,INE0J5601015,KRISHNADEF,EQ,,,Small Cap,small_cap
+20,BLS Internat.,BLS International Services Limited,INE153T01027,BLS,EQ,540073,A,Small Cap,small_cap
+21,Frontier Springs,Frontier Springs Limited,INE572D01014,FRONTSP,EQ,522195,B,Small Cap,small_cap
+22,Tips Music,Tips Music Limited,INE716B01029,TIPSMUSIC,EQ,532375,A,Small Cap,small_cap
+25,Sandur Manganese,Sandur Manganese & Iron Ores Limited,INE149K01016,SANDUMA,EQ,504918,A,Small Cap,small_cap
+26,Sudarshan Chemical Industries Limited,Sudarshan Chemical Industries Limited,INE659A01023,SUDARSCHEM,EQ,506655,A,Small Cap,small_cap
+27,Nephrocare Health Services Ltd,Nephrocare Health Services Limited,INE428V01029,NEPHROPLUS,EQ,544647,B,Small Cap,small_cap
+28,Ht Media Limited,HT Media Limited,INE501G01024,HTMEDIA,EQ,532662,B,Small Cap,small_cap
+29,TCPL Packaging Ltd,TCPL Packaging Limited,INE822C01015,TCPLPACK,EQ,523301,B,Small Cap,small_cap
+30,Shriram Nifty 1D Rate Liquid ETF,,,,,,,,not_ordinary_equity
+31,UTI Nifty 1D Rate Liquid ETF - Growth,,,,,,,,not_ordinary_equity
+32,Aegis Vopak Terminals Ltd,Aegis Vopak Terminals Limited,INE0INX01018,AEGISVOPAK,EQ,544407,A,Small Cap,small_cap
+33,Sai Capital Ltd,Sai Capital Limited,INE531X01018,SAICAPI,EQ,531931,B,Small Cap,small_cap
+34,Bharat Bijlee Limited,Bharat Bijlee Limited,INE464A01036,BBL,EQ,503960,B,Small Cap,small_cap
+35,Vinati Organics Limited,Vinati Organics Limited,INE410B01037,VINATIORGA,EQ,524200,A,Small Cap,small_cap
+36,Supreme Holdings & Hospitality Ltd,,,,,,,,unmatched_excluded_by_user
+37,Surana Solar Limited,Surana Solar Limited,INE272L01022,SURANASOL,EQ,533298,B,Small Cap,small_cap
+38,Prataap Snacks Ltd,Prataap Snacks Limited,INE393P01035,DIAMONDYD,EQ,540724,B,Small Cap,small_cap
+39,Religare Enterprises Limited,Religare Enterprises Limited,INE621H01010,RELIGARE,EQ,532915,A,Small Cap,small_cap
+40,CG-VAK Software & Exports Ltd,CG Vak Software & Exports Limited,INE084D01010,CGVAK,EQ,531489,B,Small Cap,small_cap
+41,Shankar Lal Rampal Dye-Chem Ltd,Shankar Lal Rampal Dye-Chem Limited,INE01NE01012,SRD,EQ,542232,B,Small Cap,small_cap
+42,Indian Toners & Developers Ltd,Indian Toners & Developers Limited,INE826B01026,INDTONER,EQ,523586,B,,not_in_amfi_large_or_mid
+43,R M Drip & Sprinklers Systems Ltd,R M Drip and Sprinklers Systems Limited,INE219Y01026,RMDRIP,EQ,544456,B,Small Cap,small_cap
+44,Minal Industries Ltd,Minal Industries Limited,INE097E01028,MINALIND,EQ,522235,B,Small Cap,small_cap
+45,Orissa Bengal Carrier Ltd,,,,,,,,unmatched_excluded_by_user
+46,Jubilant Ingrev.,,,,,,,,unmatched_excluded_by_user
+47,ICICI AMC,,,,,,,,unmatched_excluded_by_user
+50,Sahana Systems,,,,,,,,unmatched_excluded_by_user
+51,D.P. Abhushan,D. P. Abhushan Limited,INE266Y01019,DPABHUSHAN,BE,544161,T,Small Cap,small_cap
+52,Prizor Viztech,,,,,,,,unmatched_excluded_by_user
+53,Central Mine Pla,,,,,,,,unmatched_excluded_by_user
+54,Valiant Commun.,Valiant Communications Ltd.,INE760B01019,,,526775,B,Small Cap,small_cap
+56,M. K. Sons Fine,,,,,,,,unmatched_excluded_by_user
+57,Sedemac Mechatro,SEDEMAC Mechatronics Limited,INE00XB01019,SEDEMAC,EQ,544723,B,Small Cap,small_cap
+58,eClerx Services,eClerx Services Limited,INE738I01010,ECLERX,EQ,532927,A,Small Cap,small_cap
+59,Triveni Turbine,Triveni Turbine Limited,INE152M01016,TRITURBINE,EQ,533655,A,Small Cap,small_cap
+60,Poojaa Precision Engg.,POOJAA PRECISION ENGG. LIMITED,INE288301026,,,544844,M,,not_in_amfi_large_or_mid
+61,Corona Remedies,CORONA Remedies Limited,INE02ZQ01018,CORONA,EQ,544644,B,Small Cap,small_cap
+62,Cemindia Project,,,,,,,,unmatched_excluded_by_user
+63,Quality Power El,Quality Power Electrical Equipments Limited,INE0SII01026,QPOWER,EQ,544367,B,,not_in_amfi_large_or_mid
+64,Action Const.Eq.,Action Construction Equipment Limited,INE731H01025,ACE,EQ,532762,A,Small Cap,small_cap
+67,Kirl.Pneumatic,Kirloskar Pneumatic Company Limited,INE811A01038,KIRLPNU,EQ,505283,A,,not_in_amfi_large_or_mid
+69,Rubicon Research,Rubicon Research Limited,INE506V01022,RUBICON,EQ,544578,B,Small Cap,small_cap
+70,Sudeep Pharma,Sudeep Pharma Limited,INE0QPI01025,SUDEEPPHRM,EQ,544619,B,Small Cap,small_cap
+71,Fusion CX Ltd,Fusion CX Limited,INE0N2201019,FUSIONCX,EQ,544995,B,,not_in_amfi_large_or_mid
+72,Neuland Labs.,Neuland Laboratories Limited,INE794A01010,NEULANDLAB,EQ,524558,A,Small Cap,small_cap
+73,CARE Ratings,CARE Ratings Limited,INE752H01013,CARERATING,EQ,534804,A,Small Cap,small_cap
+74,Panache Digilife,Panache Digilife Limited,INE895W01019,PANACHE,BE,,,Small Cap,small_cap
+75,Jain Resource,,,,,,,,unmatched_excluded_by_user
+76,Syncom Formul.,Syncom Formulations (India) Limited,INE312C01025,SYNCOMF,EQ,524470,B,Small Cap,small_cap
+77,CFF Fluid,,,,,,,,unmatched_excluded_by_user
+78,Kesar India,KESAR INDIA LIMITED,INE0L1C01019,,,543542,M,Small Cap,small_cap
+79,Kovai Medical,,,,,,,,unmatched_excluded_by_user
+80,Tinna Rubber,Tinna Rubber and Infrastructure Limited,INE015C01016,TINNARUBR,EQ,530475,B,Small Cap,small_cap
+81,Aryaman Fin.Serv,Aryaman Financial Services Limited,INE032E01017,ARYAMAN,EQ,530245,B,Small Cap,small_cap
+82,NDR Auto Compon.,,,,,,,,unmatched_excluded_by_user
+83,Divi's Lab.,,,,,,,,unmatched_excluded_by_user
+85,Rentomojo,Rentomojo Limited,INE08T701025,RENTOMOJO,EQ,544915,B,,not_in_amfi_large_or_mid
+86,KSH International,KSH International Limited,INE987S01020,KSHINTL,EQ,544664,B,Small Cap,small_cap
+87,Venus Pipes,,,,,,,,unmatched_excluded_by_user
+89,SPR Auto Technologies,SPR Auto Technologies Limited,INE526E01018,SHRIPISTON,EQ,544344,A,Small Cap,small_cap
+91,Vijaya Diagnost.,Vijaya Diagnostic Centre Limited,INE043W01024,VIJAYA,EQ,543350,A,Small Cap,small_cap
+92,Avalon Tech,Avalon Technologies Limited,INE0LCL01028,AVALON,EQ,543896,A,Small Cap,small_cap
+93,Honasa Consumer,Honasa Consumer Limited,INE0J5401028,HONASA,EQ,544014,A,Small Cap,small_cap
+94,Sambhv Steel,Sambhv Steel Tubes Limited,INE12NJ01018,SAMBHV,EQ,544430,B,Small Cap,small_cap
+95,Aeroflex,,,,,,,,unmatched_excluded_by_user
+96,Indegene,Indegene Limited,INE065X01017,INDGN,EQ,544172,A,Small Cap,small_cap
+97,NGL Fine Chem,NGL Fine-Chem Limited,INE887E01022,NGLFINE,EQ,524774,B,Small Cap,small_cap
+98,Talbros Auto.,Talbros Automotive Components Limited,INE187D01029,TALBROAUTO,EQ,505160,B,Small Cap,small_cap
+99,Tempsens Instruments,Tempsens Instruments (India) Limited,INE1KZI01025,TEMPSENS,EQ,544886,B,,not_in_amfi_large_or_mid
+100,Metropolis Healt,Metropolis Healthcare Limited,INE112L01020,METROPOLIS,EQ,542650,A,Small Cap,small_cap
+102,Omnitech Engg.,,,,,,,,unmatched_excluded_by_user
+103,Natco Pharma,Natco Pharma Limited,INE987B01026,NATCOPHARM,EQ,524816,A,Small Cap,small_cap
+104,Global Health,Global Health Limited,INE474Q01031,MEDANTA,EQ,543654,A,Small Cap,small_cap
+105,Paras Defence,,,,,,,,unmatched_excluded_by_user
+106,Syrma SGS Tech.,Syrma SGS Technology Limited,INE0DYJ01015,SYRMA,EQ,543573,A,Small Cap,small_cap
+107,Dodla Dairy,Dodla Dairy Limited,INE021O01019,DODLA,EQ,543306,A,Small Cap,small_cap
+108,Time Technoplast,Time Technoplast Limited,INE508G01029,TIMETECHNO,EQ,532856,A,Small Cap,small_cap
+109,Diffusion Eng,Diffusion Engineers Limited,INE184O01015,DIFFNKG,EQ,544264,B,Small Cap,small_cap
+111,eMudhra,eMudhra Limited,INE01QM01018,EMUDHRA,EQ,543533,B,Small Cap,small_cap
+112,Gala Precis. Eng,Gala Precision Engineering Limited,INE0RE001014,GALAPREC,EQ,544244,B,Small Cap,small_cap
+113,Complete Sports and Management,COMPLETE SPORTS AND MANAGEMENT INDIA LIMITED,INE2K6801014,,,544900,M,,not_in_amfi_large_or_mid
+114,Vivid Electromech,,,,,,,,unmatched_excluded_by_user
+115,SJP Ultrasonics,SJP ULTRASONICS LIMITED,INE0S4601017,,,544980,M,,not_in_amfi_large_or_mid
+118,Force Motors,FORCE MOTORS LTD,INE451A01017,FORCEMOT,EQ,500033,A,Small Cap,small_cap
+119,Acutaas Chemical,Acutaas Chemicals Limited,INE00FF01025,ACUTAAS,EQ,543349,A,Small Cap,small_cap
+120,Banco Products,,,,,,,,unmatched_excluded_by_user
+121,Shaily Engineer.,Shaily Engineering Plastics Limited,INE151G01028,SHAILY,EQ,501423,A,Small Cap,small_cap
+123,SJS Enterprises,S.J.S. Enterprises Limited,INE284S01014,SJS,EQ,543387,A,Small Cap,small_cap
+126,Privi Speci.,Privi Speciality Chemicals Limited,INE959A01019,PRIVISCL,EQ,530117,A,Small Cap,small_cap
+127,GenXAI Analytics,,,,,,,,unmatched_excluded_by_user
+128,Airpro Technology India,,,,,,,,unmatched_excluded_by_user
+129,Fascinate Textiles,,,,,,,,unmatched_excluded_by_user
+130,Vectras Enprocon,Vectras Enprocon Limited,INE1FD201014,,,545020,M,,not_in_amfi_large_or_mid
+131,Jivial Industrie,Jivial Industries Limited,INE0V3T01017,,,544805,M,,not_in_amfi_large_or_mid
+132,Garuda Cons,,,,,,,,unmatched_excluded_by_user
+133,Garnet Construct,,,,,,,,unmatched_excluded_by_user
+134,Adisoft Technol.,,,,,,,,unmatched_excluded_by_user
+135,Vigor Plast,,,,,,,,unmatched_excluded_by_user
+136,Virtual Galaxy,,,,,,,,unmatched_excluded_by_user
+137,Borana Weaves,Borana Weaves Limited,INE16SF01016,BORANA,EQ,544404,B,Small Cap,small_cap
+138,Sri Ramakr. Mill,Sri Ramakrishna Mills (Coimbatore) Ltd.,INE306D01017,,,521178,X,Small Cap,small_cap
+139,Matrix Geo Sol.,,,,,,,,unmatched_excluded_by_user
+140,Annu Projects,Annu Projects Limited,INE103001017,ANNU,EQ,544893,B,,not_in_amfi_large_or_mid
+141,Monarch Surve.,Monarch Surveyors and Engineering Consultants Limited,INE0V0L01028,,,544453,M,,not_in_amfi_large_or_mid
+142,Techknowgreen,TECHKNOWGREEN SOLUTIONS LIMITED,INE0P4P01011,,,543991,M,Small Cap,small_cap
+143,Ceinsys Tech,Ceinsys Tech Limited,INE016Q01014,CEINSYS,EQ,538734,B,Small Cap,small_cap
+145,Western Overseas,Western Overseas Study Abroad Limited,INE1MF401019,,,544636,M,Small Cap,small_cap
+146,Signpost India,Signpost India Limited,INE0KGZ01021,SIGNPOST,EQ,544117,B,Small Cap,small_cap
+147,Kay Cee,Kaycee Industries Ltd.,INE813G01023,,,504084,X,Small Cap,small_cap
+148,Vegorama Punjabi,Vegorama Punjabi Angithi Limited,INE1L3801017,,,544765,M,Small Cap,small_cap
+149,Websol Energy,Websol Energy System Limited,INE855C01023,WEBELSOLAR,EQ,517498,A,Small Cap,small_cap
+150,Viviana Power,Viviana Power Tech Limited,INE0MEG01014,VIVIANA,EQ,,,Small Cap,small_cap
+151,Kernex Microsys.,Kernex Microsystems (India) Limited,INE202H01019,KERNEX,EQ,532686,B,Small Cap,small_cap
+152,Sunlite Recycli.,,,,,,,,unmatched_excluded_by_user
+153,Emmvee Photovol.,Emmvee Photovoltaic Power Limited,INE1C6T01020,EMMVEE,EQ,544608,B,Small Cap,small_cap
+154,Influx Health.,,,,,,,,unmatched_excluded_by_user
+155,Sathlokhar Sys.,,,,,,,,unmatched_excluded_by_user
+156,SRIT India,SRIT India Limited,INE307K01028,SRIT,EQ,544965,B,,not_in_amfi_large_or_mid
+157,Macfos,Macfos Limited,INE0OLH01013,,,543787,M,Small Cap,small_cap
+158,S J Logistics (I,,,,,,,,unmatched_excluded_by_user
+159,FlySBS Aviation,,,,,,,,unmatched_excluded_by_user
+160,Blue Water,,,,,,,,unmatched_excluded_by_user
+161,HP Telecom,,,,,,,,unmatched_excluded_by_user
