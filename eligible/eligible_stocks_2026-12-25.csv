@@ -1,0 +1,22 @@
+row_number,name,company_name,isin,nse_symbol,nse_series,bse_code,bse_group,amfi_category,surveillance_check
+12,Yes Bank Limited,Yes Bank Limited,INE528G01035,YESBANK,EQ,532648,A,Mid Cap,ASM_GSM_not_checked
+26,Multi Comm. Exc.,Multi Commodity Exchange of India Limited,INE745G01043,MCX,EQ,534091,A,Mid Cap,ASM_GSM_not_checked
+27,Hindustan Copper,Hindustan Copper Limited,INE531E01026,HINDCOPPER,EQ,513599,A,Mid Cap,ASM_GSM_not_checked
+56,BSE,BSE Limited,INE118H01025,BSE,EQ,,,Large Cap,ASM_GSM_not_checked
+57,Marico,Marico Limited,INE196A01026,MARICO,EQ,531642,A,Mid Cap,ASM_GSM_not_checked
+63,Billionbrains,Billionbrains Garage Ventures Limited,INE0HOQ01053,GROWW,EQ,544603,B,Large Cap,ASM_GSM_not_checked
+73,Eicher Motors,Eicher Motors Limited,INE066A01021,EICHERMOT,EQ,505200,A,Large Cap,ASM_GSM_not_checked
+74,Anthem Bioscienc,Anthem Biosciences Limited,INE0CZ201020,ANTHEM,EQ,544449,A,Mid Cap,ASM_GSM_not_checked
+76,A B B,ABB India Limited,INE117A01022,ABB,EQ,500002,A,Large Cap,ASM_GSM_not_checked
+91,Bosch,Bosch Limited,INE323A01026,BOSCHLTD,EQ,500530,A,Mid Cap,ASM_GSM_not_checked
+95,Zydus Lifesci.,Zydus Lifesciences Limited,INE010B01027,ZYDUSLIFE,EQ,532321,A,Mid Cap,ASM_GSM_not_checked
+97,Sun Pharma.Inds.,Sun Pharmaceutical Industries Limited,INE044A01036,SUNPHARMA,EQ,524715,A,Large Cap,ASM_GSM_not_checked
+108,Endurance Tech.,Endurance Technologies Limited,INE913H01037,ENDURANCE,EQ,540153,A,Mid Cap,ASM_GSM_not_checked
+117,MRF,MRF Limited,INE883A01011,MRF,EQ,500290,A,Mid Cap,ASM_GSM_not_checked
+123,GE Vernova T&D,GE Vernova T&D India Limited,INE200A01026,GVT&D,EQ,522275,A,Mid Cap,ASM_GSM_not_checked
+124,Nippon Life Ind.,Nippon Life India Asset Management Limited,INE298J01013,NAM-INDIA,EQ,540767,A,Mid Cap,ASM_GSM_not_checked
+129,Lupin,Lupin Limited,INE326A01037,LUPIN,EQ,500257,A,Mid Cap,ASM_GSM_not_checked
+131,Trent,Trent Limited,INE849A01020,TRENT,EQ,500251,A,Large Cap,ASM_GSM_not_checked
+132,Bajaj Auto,Bajaj Auto Limited,INE917I01010,BAJAJ-AUTO,EQ,532977,A,Large Cap,ASM_GSM_not_checked
+151,NMDC,NMDC Limited,INE584A01023,NMDC,EQ,526371,A,Mid Cap,ASM_GSM_not_checked
+168,H U D C O,Housing & Urban Development Corporation Limited,INE031A01017,HUDCO,EQ,540530,A,Mid Cap,ASM_GSM_not_checked
